@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-02",
+  "themes": [
+    {
+      "id": "aurora",
+      "name": "极光",
+      "author": "vita",
+      "desc": "深色画布上一道青绿极光，安静但一眼能认出不是默认主题。",
+      "mode": "dark",
+      "version": "1.0.0",
+      "accent": "#2dd4bf",
+      "tags": [
+        "深色",
+        "青绿",
+        "低饱和"
+      ],
+      "repo": "Vita0519/tmp-preview-themes",
+      "path": "themes/aurora/theme.json",
+      "preview": "themes/aurora/preview.png",
+      "min_version": "3.3.0",
+      "homepage": ""
+    },
+    {
+      "id": "dusk",
+      "name": "暮",
+      "author": "vita",
+      "desc": "紫罗兰夜色，偏冷的紫调画布，适合深夜长时间盯屏。",
+      "mode": "dark",
+      "version": "1.0.0",
+      "accent": "#8b5cf6",
+      "tags": [
+        "深色",
+        "紫调",
+        "夜间"
+      ],
+      "repo": "Vita0519/tmp-preview-themes",
+      "path": "themes/dusk/theme.json",
+      "preview": "themes/dusk/preview.png",
+      "min_version": "3.3.0",
+      "homepage": ""
+    },
+    {
+      "id": "linen",
+      "name": "亚麻",
+      "author": "vita",
+      "desc": "米色画布配暖棕强调色，像一本摊开的书，打印感更强。",
+      "mode": "light",
+      "version": "1.0.0",
+      "accent": "#b0724a",
+      "tags": [
+        "浅色",
+        "暖调",
+        "护眼"
+      ],
+      "repo": "Vita0519/tmp-preview-themes",
+      "path": "themes/linen/theme.json",
+      "preview": "themes/linen/preview.png",
+      "min_version": "3.3.0",
+      "homepage": ""
+    },
+    {
+      "id": "glacier",
+      "name": "冰川",
+      "author": "vita",
+      "desc": "冷白画布配冰蓝，克制清爽，适合白天光线强的环境。",
+      "mode": "light",
+      "version": "1.0.0",
+      "accent": "#0ea5e9",
+      "tags": [
+        "浅色",
+        "冷调",
+        "清爽"
+      ],
+      "repo": "Vita0519/tmp-preview-themes",
+      "path": "themes/glacier/theme.json",
+      "preview": "themes/glacier/preview.png",
+      "min_version": "3.3.0",
+      "homepage": ""
+    }
+  ]
+}

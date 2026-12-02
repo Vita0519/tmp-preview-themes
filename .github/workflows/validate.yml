@@ -1,0 +1,31 @@
+name: validate
+
+# 索引仓库的 CI：借站点仓库的校验脚本，保证「本地能过 = CI 能过」。
+# 不在本仓库复制一份校验逻辑 —— 两份规则迟早会走偏。
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  themes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: Vita0519/tmp-preview-deploy
+          path: .site
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # 站点脚本只用到标准库 + 站点自己的 backend 包，不需要装依赖
+      - name: 校验索引与全部主题
+        run: python .site/scripts/theme_check.py .
+
+      - name: 索引 JSON 能解析
+        run: python -c "import json;d=json.load(open('index.json'));print(len(d['themes']),'条')"
