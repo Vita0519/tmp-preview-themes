@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-07",
   "themes": [
     {
       "id": "aurora",
@@ -75,6 +75,26 @@
       "repo": "Vita0519/tmp-preview-themes",
       "path": "themes/glacier/theme.json",
       "preview": "themes/glacier/preview.png",
+      "min_version": "3.3.0",
+      "homepage": ""
+    },
+    {
+      "id": "dopamine",
+      "name": "多巴胺",
+      "author": "Vita0519",
+      "desc": "奶油蜜桃底配糖果玫红：18px 圆角卡片、分段糖果倒计时条、暖粉投影，热闹但正文对比度仍在 4.5:1 以上。",
+      "mode": "light",
+      "version": "1.0.0",
+      "accent": "#e11d74",
+      "tags": [
+        "浅色",
+        "暖调",
+        "高饱和",
+        "糖果色"
+      ],
+      "repo": "Vita0519/tmp-preview-themes",
+      "path": "themes/dopamine/theme.json",
+      "preview": "themes/dopamine/preview.png",
       "min_version": "3.3.0",
       "homepage": ""
     }
